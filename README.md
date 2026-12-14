@@ -1,0 +1,2 @@
+# Inwentaryzacja
+Inwentaryzacja
